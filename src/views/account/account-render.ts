@@ -199,7 +199,7 @@ export function renderAccountPage(tab: string, user: AppUser): string {
           <div class="account-actions">
             ${
               isAdminOrOwner
-                ? `<button class="btn btn-outline" id="adminPanelBtn" type="button" title="${t('Панель администратора')}" data-open-url="https://admin.cyblight.org" aria-label="⚙️ ${t('Панель администратора')}">⚙️ ${t('Панель администратора')}</button>`
+                ? `<button class="btn btn-outline" id="adminPanelBtn" type="button" title="${t('Панель администратора')}" data-open-url="https://admin.cyblight.org" aria-label="⚙️ ${t('Панель администратора')}"><span class="nav-icon" aria-hidden="true">⚙️</span><span class="nav-text">${t('Панель администратора')}</span></button>`
                 : ''
             }
             <button class="btn btn-primary" id="logoutBtn" type="button" title="${t('Выйти')}" aria-label="${t('Выйти')}">${t('Выйти')}</button>
