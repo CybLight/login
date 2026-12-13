@@ -406,7 +406,7 @@ export function buildProfileHeader(
         <div class="account-actions">
           ${
             userRole === 'admin'
-              ? `<button class="btn btn-outline" id="profileAdminPanelBtn" type="button" title="${t('Панель администратора')}" aria-label="⚙️ ${t('Панель администратора')}">⚙️ ${t('Панель администратора')}</button>`
+              ? `<button class="btn btn-outline" id="profileAdminPanelBtn" type="button" title="${t('Панель администратора')}" aria-label="${t('Панель администратора')}"><span class="nav-icon" aria-hidden="true"><img src="/assets/img/admin.svg" alt="" class="admin-panel-icon" /></span><span class="nav-text">${t('Панель администратора')}</span></button>`
               : ''
           }
           <button class="btn btn-primary" id="profileLogoutBtn" type="button" aria-label="${t('Выйти')}">${t('Выйти')}</button>

@@ -3116,6 +3116,33 @@ body.no-strawberries .strawberry-ring-wave {
   transition: transform 0.3s ease;
 }
 
+#adminPanelBtn,
+#profileAdminPanelBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 11px 14px;
+  gap: 8px;
+  border-radius: 10px;
+}
+
+#adminPanelBtn .nav-icon,
+#profileAdminPanelBtn .nav-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.admin-panel-icon {
+  width: 28px;
+  height: 28px;
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 @media (min-width: 861px) {
   .account-sidebar {
     transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
@@ -3201,13 +3228,6 @@ body.no-strawberries .strawberry-ring-wave {
     z-index: 2 !important;
   }
 
-  #adminPanelBtn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-  }
-
   .account-sidebar.is-collapsed .account-actions {
     display: none !important;
   }
@@ -3236,11 +3256,18 @@ body.no-strawberries .strawberry-ring-wave {
 
   .account-sidebar.is-collapsed #adminPanelBtn .nav-icon {
     margin: 0 !important;
+    width: 28px !important;
+    height: 28px !important;
     font-size: 18px !important;
     line-height: 1 !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
+  }
+
+  .account-sidebar.is-collapsed #adminPanelBtn .admin-panel-icon {
+    width: 28px !important;
+    height: 28px !important;
   }
 
   /* Center right content card when sidebar is collapsed */
